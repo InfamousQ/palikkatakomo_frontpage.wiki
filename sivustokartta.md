@@ -1,0 +1,20 @@
+# Sivustokartta
+
+Palikkatakomo.org sivuston sivustokartta on seuraava:
+
+* Etusivu
+  * _Mikä tämä paikka on ja onko täällä elämää?_
+  * Lyhyt kuvaus yhteisöstä ja vielä lyhyempi maininta yhdistyksestä. Mahdollie
+* Yhteisö
+  * _Mitä tapahtuu ja miten pääsen mukaan?_
+  * Tietoja yhteisön toiminnoista (kilpailut, kuvagalleria, näyttelyt
+* Yhdistys
+  * _Miksi yhdistys on olemassa? Miksi tukisin tätä liittymällä?_
+  * Tietoja yhdistyksestä, jäsenyydestä, jäseneduista ja yhdistyksen yhteistyökumppaneista. Sisältää jäseneksi liittymislomakkeen. Tietoa siitä että yhdistys organisoi yhteisölle aktiviteetteja ja sen vuoksi yhdistyksen liittyminen edistää harrastusta Suomessa.
+* Linkit
+  * Linkit yhteistyökumppanien sivustoihin sekä yleisiä LEGO sivustojen linkkejä. Toimii resurssina harrastajille.
+
+Päälinkkejä muihin liittyviin sivuihin:
+
+* [Foorumi](https://www.palikkatakomo.org/forum/)
+* [Kuvagalleria](https://palikkatakomo.kuvat.fi/kuvat/)
