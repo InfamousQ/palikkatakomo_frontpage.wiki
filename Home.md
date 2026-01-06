@@ -4,5 +4,4 @@ This wiki will be written in Finnish as the Palikkatakomo's website's main audie
 
 ### Sisältö
 
-* Suunnitelma
-  * [Sivustokartta](suunnitelma/sivustokartta)
+* [Sivustokartta](suunnitelma/sivustokartta)
