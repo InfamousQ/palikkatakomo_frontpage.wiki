@@ -8,6 +8,17 @@ Palikkatakomo.org sivuston sivustokartta on seuraava:
 * Lego harrastus
   * _Voiko tämä olla harrastus?_
   * Kuvaus erilaisista harrastusmuodoista ja harrastusaktiviteeteista.
+    * Harrastusmuodot
+      * Keräily
+      * MOC rakentaminen
+      * Animaatio
+      * Kuvaaminen
+    * Aktiviteetit
+      * Lajittelu ja säilytys
+      * Rakennushaasteet
+      * Rakennuskisat
+      * Näyttelyt
+    
   * Tarkoituksena innostaa uusia harrastajia ja näyttää harrastuksen monet muodot.
   * Visuaalisesti selkeä listaus eri harrastusmuodoista. Yksi kuva ja muutama bullet point.
 * Yhteisö
