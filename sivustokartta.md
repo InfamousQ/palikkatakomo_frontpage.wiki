@@ -12,12 +12,14 @@ Palikkatakomo.org sivuston sivustokartta on seuraava:
       * Keräily
       * MOC rakentaminen
       * Animaatio
-      * Kuvaaminen
+      * Valouvaaminen
     * Aktiviteetit
+      * Sopivien palikoiden etsintä
       * Lajittelu ja säilytys
       * Rakennushaasteet
       * Rakennuskisat
       * Näyttelyt
+      * Yhteisteokset
     
   * Tarkoituksena innostaa uusia harrastajia ja näyttää harrastuksen monet muodot.
   * Visuaalisesti selkeä listaus eri harrastusmuodoista. Yksi kuva ja muutama bullet point.
