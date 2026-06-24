@@ -24,17 +24,27 @@ Päälinkkejä muihin liittyviin sivuihin:
 * [Kuvagalleria](https://palikkatakomo.kuvat.fi/kuvat/)
 
 
-## Lego harrastus -sivu
+## Harrastus-sivu
 
 Esittelee harrastusmuodot ja aktiviteetit. Ajatuksena on luoda katsaus harrastukseen ja innostaa lukijaa. Ensin käydään läpi harrastusmuodot eli tavallisimmat tavat harrastaa:
 
-**Keräily** - "Osa harrastajista haluaa saada kokoelmiinsa tietyt setit vaikkapa Star Wars settien, kukkien tai TECHNIC autojen muodossa. Jotkut harrastajat haluavat kaiken mahdollisen, jotkut haluavat tietyt erityiset, jotkut taas ovat kiinnostuneet minifiguureista"
+**Keräily**
 
-**Rakentaminen** - "Settien rakentelu ohjeiden perusteella on monelle oiva rentoutumismuoto. Osa rakentaa oman mielikuvituksen mukaan ja jotkut työstävät muiden harrastajien tekemiä ohjeita eteenpäin. Jotkut rakentaa pientä, jotkut suurta, jotkut fiiliksen pohjilta ja jotkut insinöörimäisellä tarkkuudella"
+* Settien taikka minifiguurien keräily
+* Tietyn teeman settien keräily
+* Retro-setit ja avaamattomien settien keräily
 
-**Animaatio** - "Staattiset LEGO hahmot ja ympäristöt muuttuvat osaavan käsissä kulisseiksi ja näyttelijöiksi."
+**Rakentaminen**
 
-**Valokuvaaminen** - ""
+* Settien rakentaminen virallisten ohjeiden mukaan
+* Settien rakentaminen harrastajien luomien ohjeiden mukaan
+* Settien muokkaus
+* Omien teoksien suunnitteluja ja rakentaminen
+* Omien ohjeiden luonti
+
+**Animaatio**
+
+**Valokuvaaminen**
 
 Aktiviteetit:
 
@@ -49,3 +59,16 @@ Aktiviteetit:
 **Näyttelyt** - ""
 
 **Yhteisteokset** - ""
+
+## Yhteisö-sivu
+
+Esittelee Palikkatakomon sekä yhteisönä että yhdistyksenä. Yhteisönä Palikkatakomo toimii ensisijaisesti kohtaamispaikkana Suomen LEGO harrastajille. Palikkatakomo ry yhdistys tukee yhteisön toimintaa ja ylläpitää aktiviteetteja kuten kilpailuja.
+
+> Palikkatakomo on kaikille avoin ja ilmainen yhteisö, joka on toiminut Suomen LEGO harrastajien kohtaamispaikkana jo vuodesta 2008 asti. Yhteisön sydämmenä toimii Palikkatakomon foorumi, josta yhteisö on levinnyt tästä muihinkin some-alustoihin. Foorumin ja some-alustojen lisäksi Palikkatakomo yhteisö on mukana monessa näyttelyssä ja tapahtumassa.
+>
+> Yhteisön toimintaa tukee Palikkatakomo ry, rekisteröity yhdistys, jonka tehtävänä on edistää LEGO harrastusta Suomessaa. Palikkatakomo ry organisoi näyttelyt, kilpailut ja yhteistilaukset sekä tukee Palikkatakomo-yhteisön ja -yhdistyksen jäsenten harrastusta. Palikkatakomo ry on LEGO yhtiön tunnustama suomalaisten LEGO harrastajien yhteisö.
+
+Kuvaus Palikkatakomo aktiviteeteista: Näyttelyt, kisat, yhteisteokset, online- ja offline-miitit. Yhdistyksen jäsenille yhteistilaukset.
+
+Kutsu Palikkatakomo yhteisön jäseneksi (foorumin ja Discordin liittymislinkit). Kutsu Palikkatakomo ry:n jäseneksi (linkki jäsenhakemukseen).
+
