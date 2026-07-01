@@ -77,3 +77,13 @@ docker compose -f .develop/docker-compose.yml down
 ```
 
 Kun Lektor on päällä, voit katsoa paikallisen sisällön tuottamaan versiota `http://localhost:5000` osoitteesta.
+
+## Sisällön ja ulkoasun muokkaus
+
+Tee ensin uusi [Issue](https://github.com/InfamousQ/palikkatakomo_frontpage/issues) muokkausta varten. Kirjoita lyhyesti mitä olet muuttamassa ja mahdollisesti miksi.
+
+Tee uusi Git-branch tikettiä varten `staging` branchista. Käytä branchin nimeämisessä formaattia `tiketin numero + lyhyt kuvaus`, esim `12-change-footer-styling`.
+
+Kun olet tehnyt tarvittavat muokkaukset, tallenna muokkaukset branchiin ja tee uusi pull request, jossa lisätään tekemäsi branchin sisältö `staging` branchiin.  Älä muokkaa suoraan `main` branchia äläkä tee pull requestia siihen! Tarkoituksena on tarkistaa sisältö ja ulkoasun aina `staging` branchiin liitetyn automaattisesti päivittyvän [staging-sivuston](https://infamousq.github.io/palikkatakomo_frontpage/) kautta.
+
+Kun uusi branch on mergetetty onnistuneesti stagingiin ja staging on todettu toimivaksi, voit tehdä pull requestin staging-branchista main-branchiin.
