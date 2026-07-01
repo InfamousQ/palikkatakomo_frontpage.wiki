@@ -24,6 +24,14 @@ Päälinkkejä muihin liittyviin sivuihin:
 * [Kuvagalleria](https://palikkatakomo.kuvat.fi/kuvat/)
 
 
+## Etusivu
+
+Sivun tavoitteena on ytimekkäästi esitellä Palikkatakomo yhteisönä ja LEGO harrastajien kohtaamispaikkana.
+
+Sivulla esitellään viimeisimmät Palikkatakomon toiminnat viimeisien some-postauksien ja viimeisempien foorumin ketjujen linkkien kautta.
+
+Sivulla on kaksi päälinkkiä eteenpäin: "Tutustu Palikkatakomoon" linkki, joka vie käyttäjän "Yhteisö" sivulle ja "Lue harrastuksesta" linkki, joka vie käyttäjän "Harrastus" sivustoon. Tausta-ajatuksena on se, että sivustolla on kaksi pääasiallista kävijäkuntaa: ne jotka eivät tunne LEGO harrastusta ja ne jotka ovat kiinnostuneet harrastuksesta ja etsivät muita harrastajia.
+
 ## Harrastus-sivu
 
 Esittelee harrastusmuodot ja aktiviteetit. Ajatuksena on luoda katsaus harrastukseen ja innostaa lukijaa. Ensin käydään läpi harrastusmuodot eli tavallisimmat tavat harrastaa:
@@ -42,23 +50,39 @@ Esittelee harrastusmuodot ja aktiviteetit. Ajatuksena on luoda katsaus harrastuk
 * Omien teoksien suunnitteluja ja rakentaminen
 * Omien ohjeiden luonti
 
-**Animaatio**
-
 **Valokuvaaminen**
 
-Aktiviteetit:
+* Settien ja teoksien esittelyä kuvien kautta
+* Minifiguurien kuvaaminen seikkailemassa ympäri maailmaa
+* LEGO palikoista rakennettujen kohtauksien kuvaaminen
+* Kuva kuvalta rakentuvat stop-motion-animaatiot
 
-**Sopivien palikoiden etsintä** - ""
+Harrastusmuotojen jälkeen kuvataan aktiviteetteja, joita LEGO yhteisöt ja Palikkatakomo järjestää:
 
-**Lajittelu ja säilytys** - ""
+**Rakennuskisat**
 
-**Rakennushaasteet** - ""
+* Sääntöjen puitteissa tehtyjä rakennuskisoja
+* Kisoissa voi olla palkintoja 
 
-**Rakennuskisat** - ""
+**Näyttelyt**
 
-**Näyttelyt** - ""
+* LEGO settien esilletuonti
+* Omiien rakennelmien esilletuonti
+* Myyjäiset ja palikoiden vaihdot
 
-**Yhteisteokset** - ""
+**Yhteisteokset**
+
+* Usean harrastajan yhteisvoimin tehdyt teokset
+* Monta saman teemaista teosta
+* Yhteisteokset, joissa jokaisen rakentamat moduulit yhdistetään toisiinsa
+
+**Tapaamiset**
+
+* Paikallisten harrastajien miitit
+* Online-miitit
+* Online-chatit ja foorumit
+
+Lopuksi linkit Palikkatakomon foorumiin ja Discordiin
 
 ## Yhteisö-sivu
 
@@ -66,9 +90,24 @@ Esittelee Palikkatakomon sekä yhteisönä että yhdistyksenä. Yhteisönä Pali
 
 > Palikkatakomo on kaikille avoin ja ilmainen yhteisö, joka on toiminut Suomen LEGO harrastajien kohtaamispaikkana jo vuodesta 2008 asti. Yhteisön sydämmenä toimii Palikkatakomon foorumi, josta yhteisö on levinnyt tästä muihinkin some-alustoihin. Foorumin ja some-alustojen lisäksi Palikkatakomo yhteisö on mukana monessa näyttelyssä ja tapahtumassa.
 >
+> Palikkatakomon yhteisöön voi liittyä kuka vain ja yhteisöön kuulumiseen riittää tunnus Palikkatakomon foorumilla. Yhteisön jäsenenä voit:
+> * Osallistua LEGO keskusteluihin ja tutustua muihin harrastajiin ympäri maata
+> * Osallistua rakennuskisoihin ja yhteisteoksiin
+> * Saada tuoreinta tietoa Palikkatakomon näyttelyistä ja muusta toiminnasta
+> * Osallistua Palikkatakomon näyttelyihin
+>
+> [Kutsu Palikkatakomo yhteisön jäseneksi (foorumin ja Discordin liittymislinkit)]
+> 
 > Yhteisön toimintaa tukee Palikkatakomo ry, rekisteröity yhdistys, jonka tehtävänä on edistää LEGO harrastusta Suomessaa. Palikkatakomo ry organisoi näyttelyt, kilpailut ja yhteistilaukset sekä tukee Palikkatakomo-yhteisön ja -yhdistyksen jäsenten harrastusta. Palikkatakomo ry on LEGO yhtiön tunnustama suomalaisten LEGO harrastajien yhteisö.
+> 
+> Palikkatakomo ry:n jäseneksi voi hakea kuka tahansa 15 vuotta täyttänyt henkilö, joka hyväksyy yhdistyksen säännöt ja on valmis maksamaan yhdistyksen vuotuisen jäsenmaksun (20 €). Jäsenmaksu maksetaan kerran vuodessa. Palikkatakomo ry:n jäsenenä voit:
+> * Käyttää Palikkakomo ry:n kuvagalleriaa
+> * Saada alennuksia ry:n yhteistyökumppaneilta
+> * Osallistua yhteistilauksiin
+>
+> [Kutsu Palikkatakomo ry:n jäseneksi (linkki jäsenhakemukseen)]
+
 
 Kuvaus Palikkatakomo aktiviteeteista: Näyttelyt, kisat, yhteisteokset, online- ja offline-miitit. Yhdistyksen jäsenille yhteistilaukset.
 
-Kutsu Palikkatakomo yhteisön jäseneksi (foorumin ja Discordin liittymislinkit). Kutsu Palikkatakomo ry:n jäseneksi (linkki jäsenhakemukseen).
-
+Lista Palikkatakomo ry:n yhteistyökumppaneista.
